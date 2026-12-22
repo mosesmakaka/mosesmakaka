@@ -12,7 +12,7 @@ I build **desktop and web applications** with Java, Python and JavaScript. I als
   <img width="346" src="./profile/system-tools.svg" alt="JavaScript, Linux, Bash, Git">
 </p>
 
-## Selected work
+## Featured projects
 
 <table>
 <tr>
