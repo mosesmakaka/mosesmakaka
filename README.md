@@ -5,7 +5,7 @@
 
 I build **desktop and web applications** with Java, Python and JavaScript. I also **restore workstations**, troubleshoot hardware compatibility and write Bash scripts for Linux support.
 
-[moses1makaka@gmail.com](mailto:moses1makaka@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/mosesmakaka/)
+[moses1makaka@gmail.com](mailto:moses1makaka@gmail.com)
 
 <p>
   <img width="346" src="./profile/application-tools.svg" alt="Java, SQLite, Python, Django">
