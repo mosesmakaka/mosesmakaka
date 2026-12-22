@@ -1,6 +1,6 @@
-![Moses Makaka — IT Technician and Frontend Developer](./profile/banner.svg)
+![Moses Makaka — Software Engineering · IT Systems](./profile/banner.svg)
 
-I configure workstations, troubleshoot hardware compatibility and build web interfaces. I especially enjoy giving older computers a second life and documenting what works, what breaks and why.
+I build web and desktop applications, connect them to SQL databases, and write Bash scripts for network diagnostics. I also configure workstations and troubleshoot hardware and operating system compatibility.
 
 [LinkedIn](https://www.linkedin.com/in/mosesmakaka/) · [moses1makaka@gmail.com](mailto:moses1makaka@gmail.com)
 
