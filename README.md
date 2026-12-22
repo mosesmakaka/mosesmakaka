@@ -48,10 +48,10 @@ Select an illustration to explore the source code.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mosesmakaka/moses-codes"><img width="100%" src="./profile/pwa.svg" alt="Portfolio PWA illustration"></a>
-<h3><a href="https://github.com/mosesmakaka/moses-codes">Portfolio PWA</a></h3>
-<p>A React portfolio with a build step that generates a service worker for the site.</p>
-<sub>React · Vite · JavaScript</sub>
+<a href="https://github.com/mosesmakaka/Smart-Irrigation"><img width="100%" src="./profile/irrigation.svg" alt="Smart Irrigation illustration"></a>
+<h3><a href="https://github.com/mosesmakaka/Smart-Irrigation">Smart Irrigation</a></h3>
+<p>An IoT project exploring how connected devices can help conserve water when irrigating plants.</p>
+<sub>Internet of Things · Water management</sub>
 </td>
 
 <td width="50%" valign="top">
