@@ -17,7 +17,7 @@ I build **desktop and web applications** with Java, Python and JavaScript. I als
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mosesmakaka/supply-chain-management-system"><img width="100%" src="https://raw.githubusercontent.com/mosesmakaka/mosesmakaka/2725a5cde6bfd1fdd50046c5e884547c69601760/profile/logistics.svg" alt="Supply chain simulator"></a>
+<a href="https://github.com/mosesmakaka/supply-chain-management-system"><img width="100%" src="https://raw.githubusercontent.com/mosesmakaka/mosesmakaka/f8c4f46526a6f351349ad27495f94b41ec4fb993/profile/logistics.svg" alt="Supply chain simulator"></a>
 <h3>Supply chain simulator</h3>
 <p>I added SQLite persistence to an existing Java app. It now saves and reloads factory inventory in the background.</p>
 <a href="https://github.com/mosesmakaka/supply-chain-management-system/pull/1">Merged PR →</a>
@@ -45,7 +45,7 @@ I build **desktop and web applications** with Java, Python and JavaScript. I als
 </tr>
 </table>
 
-## IT support lab
+## IT Support & Troubleshooting
 
 - **Linux networking** · Bash scripts to [check host reachability](https://github.com/mosesmakaka/alx-system_engineering-devops/blob/master/0x07-networking_basics/5-is_the_host_on_the_network) and [list listening ports](https://github.com/mosesmakaka/alx-system_engineering-devops/blob/master/0x07-networking_basics/4-TCP_and_UDP_ports).
 - **Laptop diagnostics** · My [Lenovo IdeaPad 3 notes](https://github.com/mosesmakaka/Lenovo-IdeaPad3-11thGenIntel-Opencore-Bootloader) document working Wi-Fi, audio and touchpad support alongside an unresolved Iris Xe graphics issue.
