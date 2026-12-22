@@ -1,64 +1,51 @@
-![Moses Makaka — Software Engineering · IT Systems](./profile/banner.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="./profile/compact.svg">
+  <img width="100%" src="./profile/banner.svg" alt="Moses Makaka — Software Engineering and IT Systems">
+</picture>
 
-I build web and desktop applications, connect them to SQL databases, and write Bash scripts for network diagnostics. I also configure workstations and troubleshoot hardware and operating system compatibility.
+I build **desktop and web applications** with Java, Python and JavaScript. I also **restore workstations**, troubleshoot hardware compatibility and write Bash scripts for Linux support.
 
-[LinkedIn](https://www.linkedin.com/in/mosesmakaka/) · [moses1makaka@gmail.com](mailto:moses1makaka@gmail.com)
+[moses1makaka@gmail.com](mailto:moses1makaka@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/mosesmakaka/)
 
-## Tools and technologies
+<p>
+  <img width="346" src="./profile/application-tools.svg" alt="Java, SQLite, Python, Django">
+  <img width="346" src="./profile/system-tools.svg" alt="JavaScript, Linux, Bash, Git">
+</p>
 
-![Windows, Linux, Bash, Git, JavaScript, React, HTML, CSS, Java, MySQL and Python](https://skillicons.dev/icons?i=windows,linux,bash,git,js,react,html,css,java,mysql,py&perline=11)
-
-## IT support and systems
-
-<a href="https://github.com/mosesmakaka/Optiplex-3050-SFF-EFI-Bootloader"><img align="right" width="38%" src="https://github.com/user-attachments/assets/7f772db1-9192-44f9-8dae-69159822794e" alt="Desktop screenshot from the Dell OptiPlex 3050 lab"></a>
-
-**[Dell OptiPlex 3050 · Workstation rebuild](https://github.com/mosesmakaka/Optiplex-3050-SFF-EFI-Bootloader)**
-
-Repurposed a small-form-factor business PC as a macOS Tahoe lab workstation with a custom EFI configuration. The project documents the hardware and shows the desktop running on the rebuilt machine.
-
-<br clear="right">
-
-**[Lenovo IdeaPad 3 · Hardware compatibility](https://github.com/mosesmakaka/Lenovo-IdeaPad3-11thGenIntel-Opencore-Bootloader)**
-
-Documented an OpenCore setup for an 11th-generation Intel laptop, including its wireless adapter, audio and touchpad. The notes flag an unresolved Intel Iris Xe graphics issue.
-
-**[Linux support lab · Network diagnostics and permissions](https://github.com/mosesmakaka/alx-system_engineering-devops)**
-
-A collection of Bash exercises covering [host reachability](https://github.com/mosesmakaka/alx-system_engineering-devops/blob/master/0x07-networking_basics/5-is_the_host_on_the_network), [Unix permissions](https://github.com/mosesmakaka/alx-system_engineering-devops/tree/master/0x01-shell_permissions) and shell redirection.
-
-## Selected software projects
-
-Select an illustration to explore the source code.
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mosesmakaka/bankManagement-JAVA-SQL-"><img width="100%" src="./profile/bank.svg" alt="Bank management system illustration"></a>
-<h3><a href="https://github.com/mosesmakaka/bankManagement-JAVA-SQL-">Bank management system</a></h3>
-<p>Register accounts, make deposits and process withdrawals through a desktop interface.</p>
-<sub>Java · Swing · JDBC · MySQL</sub>
+<a href="https://github.com/mosesmakaka/supply-chain-management-system"><img width="100%" src="./profile/logistics.svg" alt="Supply chain simulator"></a>
+<h3>Supply chain simulator</h3>
+<p>I added SQLite persistence to an existing Java app. It now saves and reloads factory inventory in the background.</p>
+<a href="https://github.com/mosesmakaka/supply-chain-management-system/pull/1">Merged PR →</a>
 </td>
-
 <td width="50%" valign="top">
-<a href="https://github.com/mosesmakaka/supply-chain-management-system"><img width="100%" src="./profile/supply.svg" alt="Supply chain simulator illustration"></a>
-<h3><a href="https://github.com/mosesmakaka/supply-chain-management-system">Supply chain simulator</a></h3>
-<p>Follow goods from producer to customer as each sale checks funds, inventory and storage capacity.</p>
-<sub>Java · Swing</sub>
+<a href="https://github.com/mosesmakaka/Optiplex-3050-SFF-EFI-Bootloader"><img width="100%" src="./profile/workstation.svg" alt="Dell OptiPlex 3050 lab workstation"></a>
+<h3>OptiPlex 3050 rebuild</h3>
+<p>I set up a Dell office PC as an OpenCore lab workstation and documented how to restore audio on macOS Tahoe.</p>
+<a href="https://github.com/mosesmakaka/Optiplex-3050-SFF-EFI-Bootloader#installation-notes">Build notes →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mosesmakaka/Smart-Irrigation"><img width="100%" src="./profile/irrigation.svg" alt="Smart Irrigation illustration"></a>
-<h3><a href="https://github.com/mosesmakaka/Smart-Irrigation">Smart Irrigation</a></h3>
-<p>An IoT project exploring how connected devices can help conserve water when irrigating plants.</p>
-<sub>Internet of Things · Water management</sub>
+<a href="https://github.com/mosesmakaka/material3-web-app"><img width="100%" src="./profile/palette.svg" alt="Material 3 color and typography controls"></a>
+<h3>Material 3 theme editor</h3>
+<p>My JavaScript theme editor turns one accent color into 12 CSS variables for surfaces and text.</p>
+<a href="https://github.com/mosesmakaka/material3-web-app/blob/main/script.js#L102-L161">Theme logic →</a>
 </td>
-
 <td width="50%" valign="top">
-<a href="https://github.com/mosesmakaka/material3-web-app"><img width="100%" src="./profile/material.svg" alt="Material 3 Expressive illustration"></a>
-<h3><a href="https://github.com/mosesmakaka/material3-web-app">Material 3 Expressive</a></h3>
-<p>Explore how color, typography and shape change across light and dark themes.</p>
-<sub>Material Web · CSS · JavaScript</sub>
+<a href="https://github.com/mosesmakaka/Text-to-Speech-Service"><img width="100%" src="./profile/speech.svg" alt="Text converted into an audio waveform"></a>
+<h3>Text to speech</h3>
+<p>I built a Django prototype that uses Google Text-to-Speech to convert form input into an MP3.</p>
+<a href="https://github.com/mosesmakaka/Text-to-Speech-Service/blob/main/Text2Speech/myapp/views.py">Python code →</a>
 </td>
 </tr>
 </table>
+
+## IT support lab
+
+- **Linux networking** · Bash scripts to [check host reachability](https://github.com/mosesmakaka/alx-system_engineering-devops/blob/master/0x07-networking_basics/5-is_the_host_on_the_network) and [list listening ports](https://github.com/mosesmakaka/alx-system_engineering-devops/blob/master/0x07-networking_basics/4-TCP_and_UDP_ports).
+- **Laptop diagnostics** · My [Lenovo IdeaPad 3 notes](https://github.com/mosesmakaka/Lenovo-IdeaPad3-11thGenIntel-Opencore-Bootloader) document working Wi-Fi, audio and touchpad support alongside an unresolved Iris Xe graphics issue.
