@@ -17,13 +17,13 @@ I build **desktop and web applications** with Java, Python and JavaScript. I als
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mosesmakaka/supply-chain-management-system"><img width="100%" src="https://raw.githubusercontent.com/mosesmakaka/mosesmakaka/main/profile/logistics.svg?v=2725a5cd" alt="Supply chain simulator"></a>
+<a href="https://github.com/mosesmakaka/supply-chain-management-system"><img width="100%" src="https://raw.githubusercontent.com/mosesmakaka/mosesmakaka/2725a5cde6bfd1fdd50046c5e884547c69601760/profile/logistics.svg" alt="Supply chain simulator"></a>
 <h3>Supply chain simulator</h3>
 <p>I added SQLite persistence to an existing Java app. It now saves and reloads factory inventory in the background.</p>
 <a href="https://github.com/mosesmakaka/supply-chain-management-system/pull/1">Merged PR →</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/mosesmakaka/Optiplex-3050-SFF-EFI-Bootloader"><img width="100%" src="https://raw.githubusercontent.com/mosesmakaka/mosesmakaka/main/profile/workstation.svg?v=2725a5cd" alt="Dell OptiPlex 3050 lab workstation"></a>
+<a href="https://github.com/mosesmakaka/Optiplex-3050-SFF-EFI-Bootloader"><img width="100%" src="https://raw.githubusercontent.com/mosesmakaka/mosesmakaka/2725a5cde6bfd1fdd50046c5e884547c69601760/profile/workstation.svg" alt="Dell OptiPlex 3050 lab workstation"></a>
 <h3>OptiPlex 3050 rebuild</h3>
 <p>I set up a Dell office PC as an OpenCore lab workstation and documented how to restore audio on macOS Tahoe.</p>
 <a href="https://github.com/mosesmakaka/Optiplex-3050-SFF-EFI-Bootloader#installation-notes">Build notes →</a>
@@ -31,13 +31,13 @@ I build **desktop and web applications** with Java, Python and JavaScript. I als
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mosesmakaka/material3-web-app"><img width="100%" src="https://raw.githubusercontent.com/mosesmakaka/mosesmakaka/main/profile/palette.svg?v=2725a5cd" alt="Material 3 color and typography controls"></a>
+<a href="https://github.com/mosesmakaka/material3-web-app"><img width="100%" src="https://raw.githubusercontent.com/mosesmakaka/mosesmakaka/2725a5cde6bfd1fdd50046c5e884547c69601760/profile/palette.svg" alt="Material 3 color and typography controls"></a>
 <h3>Material 3 theme editor</h3>
 <p>My JavaScript theme editor turns one accent color into 12 CSS variables for surfaces and text.</p>
 <a href="https://github.com/mosesmakaka/material3-web-app/blob/main/script.js#L102-L161">Theme logic →</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/mosesmakaka/Text-to-Speech-Service"><img width="100%" src="https://raw.githubusercontent.com/mosesmakaka/mosesmakaka/main/profile/speech.svg?v=2725a5cd" alt="Text converted into an audio waveform"></a>
+<a href="https://github.com/mosesmakaka/Text-to-Speech-Service"><img width="100%" src="https://raw.githubusercontent.com/mosesmakaka/mosesmakaka/2725a5cde6bfd1fdd50046c5e884547c69601760/profile/speech.svg" alt="Text converted into an audio waveform"></a>
 <h3>Text to speech</h3>
 <p>I built a Django prototype that uses Google Text-to-Speech to convert form input into an MP3.</p>
 <a href="https://github.com/mosesmakaka/Text-to-Speech-Service/blob/main/Text2Speech/myapp/views.py">Python code →</a>
